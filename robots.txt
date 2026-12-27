@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://yahooyahoo99.github.io/sitemap.xml
+Sitemap: https://sabbaq.me/sitemap.xml
